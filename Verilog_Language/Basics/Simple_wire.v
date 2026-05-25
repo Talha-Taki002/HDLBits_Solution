@@ -1,0 +1,6 @@
+// HDLBits Problem: Simple wire
+// Link: https://hdlbits.01xz.net/wiki/wire
+
+module top_module(input in, output out);
+    assign out = in;
+endmodule

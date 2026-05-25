@@ -1,0 +1,7 @@
+// HDLBits Problem: 2-to-1 multiplexer
+// Link: https://hdlbits.01xz.net/wiki/mux2to1
+
+module top_module(output wire out, input wire a, b, sel); 
+    assign out = ~sel&a | sel&b;
+
+endmodule

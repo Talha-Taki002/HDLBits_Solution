@@ -1,0 +1,16 @@
+// HDLBits Problem: Detect both edges
+// Link: https://hdlbits.01xz.net/wiki/edgedetect2
+
+module top_module (
+    input clk,
+    input [7:0] in,
+    output [7:0] anyedge
+);	
+    reg [7:0] last;
+    
+    always @(posedge clk) begin
+        last <= in;
+        anyedge <= last ^ in;
+    end
+
+endmodule
